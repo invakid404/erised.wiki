@@ -1,0 +1,1 @@
+Erised uses [Qt Plugins](https://doc.qt.io/qt-5/plugins.html) for its widget system. The interface that must be implemented by the widgets is defined [here](https://github.com/invakid404/erised/blob/main/widget/interface.h) and a basic example is implemented [here](https://github.com/invakid404/erised/tree/main/test-widget).
